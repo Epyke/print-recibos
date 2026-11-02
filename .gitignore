@@ -1,0 +1,11 @@
+# build output (the .exe is published as a GitHub Release, not committed)
+build/
+dist/
+release/
+*.spec
+*.exe
+__pycache__/
+
+# personal data: never commit payslips or local settings
+*.pdf
+print_recibos_config.json
